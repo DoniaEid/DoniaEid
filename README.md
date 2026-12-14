@@ -1,198 +1,267 @@
- 
-<div align="center">
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Donia+Eid+%F0%9F%91%8B;Software+Developer;ASP.NET+Core+%7C+Python+%7C+SQL;Building+Ideas+Into+Reality" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12c2e9,50:c471ed,100:f64f59&height=250&section=header&text=Donia%20Eid&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%" />
 
-<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F64F59&center=true&vCenter=true&width=700&lines=Software+Developer;C%23+%7C+ASP.NET+Core+%7C+Python;Full+Stack+Web+Development;Building+Ideas+Into+Reality" alt="Typing SVG" />
 
-<a href="https://github.com/DoniaEid">
-<img src="https://img.shields.io/badge/GitHub-DoniaEid-181717?style=for-the-badge&logo=github" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=DoniaEid&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" />
+<p align="center">
+  <a href="https://github.com/DoniaEid">
+    <img src="https://img.shields.io/github/followers/DoniaEid?label=Followers&style=for-the-badge&color=12c2e9&logo=github" alt="Followers"/>
+  </a>
+  <a href="https://github.com/DoniaEid?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-f64f59?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-# 🚀 About Me
+### 🚀 About Me
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Coding animation"/>
 
 Hello! I'm **Donia Eid**, a software development enthusiast passionate about building practical applications, solving complex problems, and exploring modern technologies.
 
-🎓 **Focus:** Software Development, Full Stack Web Development, and Database Engineering.
-
-💻 **Backend Development:** Building web applications using C#, ASP.NET Core MVC, Entity Framework Core, and SQL Server.
-
-🧠 **Problem Solving:** Exploring algorithms, optimization techniques, and computational problem-solving.
-
-🤖 **Machine Learning:** Working with Python, Scikit-learn, Decision Trees, and Random Forest models.
-
-🌱 **Currently Exploring:** Advanced ASP.NET Core, Software Engineering, Machine Learning, and Optimization Algorithms.
-
-💡 **My Philosophy:** "Great software is built with curiosity, creativity, and continuous learning."
+- 🎓 **Focus:** Software Development, Full Stack Web Development, and Database Engineering.
+- 💻 **Backend Development:** Building web applications using C#, ASP.NET Core MVC, Entity Framework Core, and SQL Server.
+- 🧠 **Problem Solving:** Exploring algorithms, optimization techniques, and computational problem-solving.
+- 🤖 **Machine Learning:** Working with Python, Scikit-learn, Decision Trees, and Random Forest models.
+- 🌱 **Learning & Practicing:** Advanced ASP.NET Core, Software Engineering, Machine Learning, and Optimization Algorithms.
+- 💡 **Philosophy:** *"Great software is built with curiosity, creativity, and continuous learning."*
 
 ---
 
-# 🛠️ The Tech Universe
+### 🛠️ The Tech Universe
 
-### 💻 Programming Languages
+<div align="center">
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=cs,py,js,html,css&theme=dark" />
+**Backend Development & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio&theme=dark" alt="Backend technologies"/>
+
+<br/>
+
+**Programming Languages & Web Technologies**
+
+<img src="https://skillicons.dev/icons?i=py,js,html,css,bootstrap&theme=dark" alt="Programming languages and web technologies"/>
+
+<br/>
+
+**Databases & Development Tools**
+
+<img src="https://skillicons.dev/icons?i=sqlserver,mysql,git,github,vscode&theme=dark" alt="Databases and tools"/>
+
 </div>
 
-### ⚙️ Backend & Frameworks
-
-<div align="left">
-<img src="https://skillicons.dev/icons?i=dotnet,bootstrap&theme=dark" />
-</div>
+**⚙️ Backend Concepts**
 
 - ASP.NET Core MVC
 - Entity Framework Core
 - ASP.NET Core Identity
+- Role-Based Authorization
 - RESTful API Fundamentals
 
-### 🗄️ Databases & Development Tools
+**🤖 Data Science & Machine Learning**
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=sqlserver,mysql,git,github,visualstudio,vscode&theme=dark" />
-</div>
-
-### 🤖 Data Science & Machine Learning
-
-- Python
-- Pandas
+- Python & Pandas
 - Scikit-learn
 - Decision Tree
 - Random Forest
-- Model Evaluation & Feature Selection
+- Feature Selection & Feature Importance
+- Model Evaluation
 
 ---
 
-# 📊 Language Distribution & Insights
+### 📊 Language Distribution & Insights
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoniaEid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DoniaEid&theme=tokyonight" width="400" alt="Most used languages"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=DoniaEid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DoniaEid&theme=tokyonight" width="400" alt="GitHub statistics"/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=DoniaEid&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8" />
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=DoniaEid&theme=tokyonight&hide_border=true" width="100%" alt="GitHub streak"/>
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DoniaEid&theme=tokyonight" width="100%" alt="GitHub profile details"/>
 
 </div>
 
 ---
 
-# 📅 Global Contribution Graph
+### 📅 Global Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DoniaEid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF" width="100%" />
+<a href="https://github.com/DoniaEid">
+<img src="https://ghchart.rshah.org/12c2e9/DoniaEid" alt="Donia Eid's GitHub Contributions" width="100%"/>
+</a>
 
 </div>
 
 ---
 
-# 🚀 Featured Projects
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:12c2e9,50:c471ed,100:f64f59&height=45&text=⚡%20FEATURED%20ENGINEERING%20PROJECTS&fontSize=20&fontColor=fff" width="100%" />
+</div>
 
-## 🏥 Hospital Nurse Rostering Optimization Algorithms
+<br/>
 
-An intelligent scheduling project focused on solving the Nurse Rostering Problem by generating nurse schedules while considering multiple constraints.
+<table width="100%">
+<tr>
+<td width="50%" valign="top" align="center">
 
-**⚡ Optimization Algorithms**
+<br/>
 
-- Genetic Algorithm for generating and evolving schedules.
-- Backtracking for systematic constraint-based assignment.
-- Local Search for improving existing schedules.
-- Fitness Evaluation for measuring solution quality.
+<img src="https://img.shields.io/badge/Optimization-Python-12c2e9?style=for-the-badge&logo=python&logoColor=white"/>
 
-**🧩 Core Concepts**
+<h3>🏥 Hospital Nurse Rostering Optimization</h3>
 
-- Hard and Soft Constraints.
-- Nurse Shift Allocation.
-- Scheduling Optimization.
-- Algorithm Performance Evaluation.
-
-**🛠️ Technologies:** Python, Optimization Algorithms.
+<p align="left"><i>An intelligent scheduling project focused on generating optimized nurse schedules while satisfying multiple constraints.</i></p>
 
 <div align="left">
+
+- <b>Genetic Algorithm:</b> Generating and evolving schedules.
+- <b>Backtracking:</b> Constraint-based assignment.
+- <b>Local Search:</b> Improving existing solutions.
+- <b>Fitness Evaluation:</b> Measuring solution quality.
+
+</div>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="45"/>
+
+<br/><br/>
+
 <a href="https://github.com/DoniaEid/Hospital-Nurse-Rostering-Optimization">
-<img src="https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/View%20Repository-%E2%9E%94-12c2e9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-</div>
 
----
+<br/><br/>
 
-## 🎓 EduHub – Learning Management System
+</td>
 
-A full-stack educational platform designed to connect students and instructors through an interactive online learning experience.
+<td width="50%" valign="top" align="center">
 
-**📚 Student Features**
+<br/>
 
-- Browse and discover available courses.
-- Search and filter courses.
-- View course details and instructor information.
-- Rate and review courses.
+<img src="https://img.shields.io/badge/Full%20Stack-ASP.NET%20Core-c471ed?style=for-the-badge&logo=dotnet&logoColor=white"/>
 
-**👨‍🏫 Instructor Features**
+<h3>🎓 EduHub – Learning Management System</h3>
 
-- Instructor profiles and professional information.
-- Course management.
-- Course content and learning management.
-
-**🔐 Authentication & Security**
-
-- ASP.NET Core Identity.
-- Role-Based Authorization.
-- Student, Instructor, and Admin roles.
-
-**🗄️ Database & Architecture**
-
-- Entity Framework Core.
-- SQL Server.
-- Relational Database Design.
-- ASP.NET Core MVC Architecture.
-
-**🛠️ Technologies:** C#, ASP.NET Core MVC, EF Core, SQL Server, HTML, CSS, JavaScript, Bootstrap.
+<p align="left"><i>A full-stack educational platform connecting students and instructors through an interactive learning experience.</i></p>
 
 <div align="left">
+
+- <b>Students:</b> Browse, search, and filter courses.
+- <b>Instructors:</b> Profiles and course management.
+- <b>Security:</b> Authentication and role-based authorization.
+- <b>Database:</b> Relational database using SQL Server.
+
+</div>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,sqlserver,js&theme=dark" width="180"/>
+
+<br/><br/>
+
 <a href="https://github.com/DoniaEid/EduHub-">
-<img src="https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/View%20Repository-%E2%9E%94-c471ed?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" align="center">
+
+<br/>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-Python-f64f59?style=for-the-badge&logo=python&logoColor=white"/>
+
+<h3>🛡️ Network Intrusion Detection</h3>
+
+<p align="left"><i>A machine learning project for detecting and classifying network intrusion activities using supervised learning.</i></p>
+
+<div align="left">
+
+- <b>Models:</b> Decision Tree and Random Forest.
+- <b>Preprocessing:</b> Dataset preparation and feature selection.
+- <b>Evaluation:</b> Classification reports and confusion matrix.
+- <b>Analysis:</b> Feature importance and model performance.
+
+</div>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="45"/>
+
+<br/><br/>
+
+<a href="https://github.com/DoniaEid?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20Repositories-%E2%9E%94-f64f59?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+</td>
+
+<td width="50%" valign="top" align="center">
+
+<br/>
+
+<img src="https://img.shields.io/badge/Software%20Engineering-Problem%20Solving-00599C?style=for-the-badge&logo=github&logoColor=white"/>
+
+<h3>🧩 Algorithms & Problem Solving</h3>
+
+<p align="left"><i>Exploring algorithmic thinking, optimization techniques, and structured software development through practical projects.</i></p>
+
+<div align="left">
+
+- <b>Algorithms:</b> Search and optimization techniques.
+- <b>Problem Solving:</b> Breaking down complex problems.
+- <b>Development:</b> Writing structured and maintainable code.
+- <b>Collaboration:</b> Working on team-based projects.
+
+</div>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=cs,python,git&theme=dark" width="120"/>
+
+<br/><br/>
+
+<a href="https://github.com/DoniaEid?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Projects-%E2%9E%94-00599C?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+<a href="https://github.com/DoniaEid?tab=repositories">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:12c2e9,50:c471ed,100:f64f59&height=50&text=🚀%20EXPLORE%20ALL%20REPOSITORIES%20→&fontSize=18&fontColor=fff" width="450" alt="Explore repositories"/>
 </a>
 </div>
 
 ---
 
-## 🛡️ Network Intrusion Detection using Machine Learning
-
-A machine learning project focused on detecting and classifying network intrusion activities using supervised learning algorithms.
-
-**🤖 Machine Learning Models**
-
-- Decision Tree Classifier.
-- Random Forest Classifier.
-
-**📊 Data Processing & Evaluation**
-
-- Dataset Preprocessing.
-- Feature Selection.
-- Feature Importance Analysis.
-- Classification Reports.
-- Confusion Matrix.
-- Model Performance Evaluation.
-
-**🎯 Classification Categories**
-
-- DoS Attack.
-- Normal Traffic.
-- Probe Attack.
-- R2L Attack.
-- U2R Attack.
-
-**🛠️ Technologies:** Python, Scikit-learn, Pandas, Machine Learning.
-
----
-
-# 🌱 Beyond the Code
+### 🌱 Beyond the Code
 
 - 📖 Continuous learning and technical exploration.
 - 🧩 Algorithmic thinking and problem-solving.
@@ -204,17 +273,16 @@ A machine learning project focused on detecting and classifying network intrusio
 
 <div align="center">
 
-# 💙 Let's Build Something Great!
+### 💙 Let's Build Something Great!
 
 **"Code with curiosity. Learn with passion. Build with purpose."**
 
 <a href="https://github.com/DoniaEid">
-<img src="https://img.shields.io/badge/Follow_My_Journey-DoniaEid-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Follow_My_Journey-DoniaEid-12c2e9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:0EA5E9&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12c2e9,50:c471ed,100:f64f59&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
-
