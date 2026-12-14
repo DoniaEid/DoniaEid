@@ -41,13 +41,7 @@
     <a href="https://github.com/DoniaEid/Hospital-Nurse-Rostering-Optimization">View Project</a>
   </li>
   <br>
-  <li>
-    🤖 <strong>Network Intrusion Detection</strong>
-    <br>
-    A Machine Learning project using Python, Decision Tree, and Random Forest for network attack classification.
-    <br>
-    <a href="https://github.com/DoniaEid?tab=repositories">View Repositories</a>
-  </li>
+ 
 </ul>
 
 <br>
