@@ -1,15 +1,16 @@
-&#x20;\<div align="center">
+ 
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Hi%2C+I)'m+Donia+Eid+%F0%9F%91%8B;Software+Developer;ASP.NET+Core+%7C+Python+%7C+SQL;Building+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Donia+Eid+%F0%9F%91%8B;Software+Developer;ASP.NET+Core+%7C+Python+%7C+SQL;Building+Ideas+Into+Reality" />
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/DoniaEid](https://github.com/DoniaEid)">
-\<img src="[https://img.shields.io/badge/GitHub-DoniaEid-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-DoniaEid-181717?style=for-the-badge\&logo=github)" />
-\</a>
-\<img src="[https://komarev.com/ghpvc/?username=DoniaEid&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=DoniaEid\&style=for-the-badge\&color=0EA5E9\&label=PROFILE+VIEWS)" />
+<a href="https://github.com/DoniaEid">
+<img src="https://img.shields.io/badge/GitHub-DoniaEid-181717?style=for-the-badge&logo=github" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=DoniaEid&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" />
 
-\</div>
+</div>
 
 ---
 
@@ -35,15 +36,15 @@ Hello! I'm **Donia Eid**, a software development enthusiast passionate about bui
 
 ### 💻 Programming Languages
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=cs,py,js,html,css&theme=dark](https://skillicons.dev/icons?i=cs,py,js,html,css\&theme=dark)" />
-\</div>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=cs,py,js,html,css&theme=dark" />
+</div>
 
 ### ⚙️ Backend & Frameworks
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=dotnet,bootstrap&theme=dark](https://skillicons.dev/icons?i=dotnet,bootstrap\&theme=dark)" />
-\</div>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=dotnet,bootstrap&theme=dark" />
+</div>
 
 - ASP.NET Core MVC
 - Entity Framework Core
@@ -52,9 +53,9 @@ Hello! I'm **Donia Eid**, a software development enthusiast passionate about bui
 
 ### 🗄️ Databases & Development Tools
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=sqlserver,mysql,git,github,visualstudio,vscode&theme=dark](https://skillicons.dev/icons?i=sqlserver,mysql,git,github,visualstudio,vscode\&theme=dark)" />
-\</div>
+<div align="left">
+<img src="https://skillicons.dev/icons?i=sqlserver,mysql,git,github,visualstudio,vscode&theme=dark" />
+</div>
 
 ### 🤖 Data Science & Machine Learning
 
@@ -69,25 +70,25 @@ Hello! I'm **Donia Eid**, a software development enthusiast passionate about bui
 
 # 📊 Language Distribution & Insights
 
-\<div align="center">
+<div align="center">
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DoniaEid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=DoniaEid\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8)" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoniaEid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=DoniaEid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8](https://github-readme-stats.vercel.app/api?username=DoniaEid\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8)" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=DoniaEid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=DoniaEid&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8](https://streak-stats.demolab.com?user=DoniaEid\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8)" />
+<img width="75%" src="https://streak-stats.demolab.com?user=DoniaEid&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8" />
 
-\</div>
+</div>
 
 ---
 
 # 📅 Global Contribution Graph
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=DoniaEid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF](https://github-readme-activity-graph.vercel.app/graph?username=DoniaEid\&theme=tokyo-night\&hide_border=true\&bg_color=0D1117\&color=38BDF8\&line=0EA5E9\&point=FFFFFF)" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=DoniaEid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF" width="100%" />
 
-\</div>
+</div>
 
 ---
 
@@ -113,11 +114,11 @@ An intelligent scheduling project focused on solving the Nurse Rostering Problem
 
 **🛠️ Technologies:** Python, Optimization Algorithms.
 
-\<div align="left">
-\<a href="[https://github.com/DoniaEid/Hospital-Nurse-Rostering-Optimization](https://github.com/DoniaEid/Hospital-Nurse-Rostering-Optimization)">
-\<img src="[https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\</div>
+<div align="left">
+<a href="https://github.com/DoniaEid/Hospital-Nurse-Rostering-Optimization">
+<img src="https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</div>
 
 ---
 
@@ -153,11 +154,11 @@ A full-stack educational platform designed to connect students and instructors t
 
 **🛠️ Technologies:** C#, ASP.NET Core MVC, EF Core, SQL Server, HTML, CSS, JavaScript, Bootstrap.
 
-\<div align="left">
-\<a href="[https://github.com/DoniaEid/EduHub-](https://github.com/DoniaEid/EduHub-)">
-\<img src="[https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\</div>
+<div align="left">
+<a href="https://github.com/DoniaEid/EduHub-">
+<img src="https://img.shields.io/badge/Explore_Project-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</div>
 
 ---
 
@@ -201,16 +202,19 @@ A machine learning project focused on detecting and classifying network intrusio
 
 ---
 
-\<div align="center">
+<div align="center">
 
 # 💙 Let's Build Something Great!
 
 **"Code with curiosity. Learn with passion. Build with purpose."**
 
-\<a href="[https://github.com/DoniaEid](https://github.com/DoniaEid)"> \<img src="[https://img.shields.io/badge/Follow_My_Journey-DoniaEid-0EA5E9?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Follow_My_Journey-DoniaEid-0EA5E9?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/DoniaEid">
+<img src="https://img.shields.io/badge/Follow_My_Journey-DoniaEid-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:0EA5E9&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:071426,50:075985,100:0EA5E9\&height=120\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:075985,100:0EA5E9&height=120&section=footer" width="100%" />
 
-\</div>
+</div>
+
