@@ -1,86 +1,116 @@
-<h1 align="center">👋 Hey there, I'm <span style="color:#00BFFF">Donia Eid</span></h1>
-<h3 align="center">🚀.Net Backend Developer </h3>
+# ✨ DONIA EID
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello%20I'm%20Donia%20Eid;.Net%20Backend%20Developer;Competitive%20Programmer%20(ICPC%20Participant)&font=Fira%20Code&center=true&width=700&height=60&duration=3000&pause=1000&color=00C6FF&color2=0072FF&vCenter=true&size=24" alt="Typing SVG" />
-</p>
+\<div align="center">
 
-## 💫 About Me
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=220&section=header&text=Donia%20Eid&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Problem%20Solver&descAlignY=58&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:0891B2\&height=220\&section=header\&text=Donia%20Eid\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&desc=Software%20Developer%20%7C%20Problem%20Solver\&descAlignY=58\&descSize=18)" width="100%" />
 
-- 🎓 **Computer Science Student** at Helwan University (FCAI).
-- 💻 **Competitive Programmer** | Active on Codeforces & LeetCode (ICPC Community Member).
-- ⚙️ Deeply interested in **Backend Architecture**, **Database Design**, and **System Scalability**.
-- 🛠️ Currently focusing on **.Net**, and advanced **SQL** problem solving.
+### 💻 Software Developer | .NET Full Stack
 
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/yusufyusie/yusufyusie/blob/main/line.gif">
-  <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
-</a>
+*Turning ideas into code, and challenges into solutions.*
 
-## 🧠 Languages & Tools
 
-<p align="left">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" width="50" title="Java"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original.svg" width="50" title="Spring Boot"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" width="50" title="C++"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" width="50" title="C"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" width="50" title="PHP"/>
-</p>
 
-<p align="left">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" width="50" title="HTML5"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" width="50" title="CSS3"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="50" title="JavaScript"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" width="50" title="MySQL / SQL"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="50" title="SQL Server"/>
-</p>
+\</div>
 
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="50" title="Git"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" width="50" title="Postman"/> &nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg" width="50" title="IntelliJ IDEA"/> &nbsp;&nbsp;&nbsp;
- <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" width="50" title="C#" />
-</p>
-  ### 📤 Find me on
-<p align="center">
-  <table align="center">
-    <tr>
-        <td align="center" width="90">
-         <a href="https://www.linkedin.com/in/donia-eid-916993355" target="_blank">
-           <img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/linkedin.svg" width="48" height="48" alt="LinkedIn"/>
-         </a>
-        </td>
-        <td align="center" width="90">
-         <a href="mailto:doniaeid815@gmail.com" target="_blank">
-           <img src="https://github.com/gayanvoice/github-active-users-monitor/raw/master/public/images/icons/gmail.svg" width="48" height="48" alt="Gmail"/>
-         </a>
-       </td>
-    </tr>
-  </table>
-</p>
-## 📊 GitHub Stats
+---
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=DoniaEid&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=AhmedDabish&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedDabish&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-  <img width="48%" src="https://github-readme-activity-graph.vercel.app/graph?username=AhmedDabish&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</p>
+## 👩🏻‍💻 A Little About Me
 
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/yusufyusie/yusufyusie/blob/main/line.gif">
-  <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
-</a>
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy-ahmed.vercel.app/?username=DoniaEid&theme=onestar&no-bg=true&no-frame=true&row=1&column=7&v=3" alt="GitHub Trophies" />
-</p>
+I'm Donia, a software development enthusiast passionate about building applications, solving problems, and exploring new technologies.
 
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AhmedDabish/AhmedDabish/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-</p>
+- 💡 Interested in Software Engineering and Full Stack Development.
+- 💻 Working with C#, ASP.NET Core, and Python.
+- 🧠 Exploring Algorithms, Optimization, and Machine Learning.
+- 🚀 Love learning by building real-world projects.
+- ✨ Always looking for new challenges and opportunities to grow.
 
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/yusufyusie/yusufyusie/blob/main/line.gif">
-  <img src="https://github.com/yusufyusie/yusufyusie/raw/main/line.gif" alt="divider" style="max-width: 100%; display: inline-block;"/>
-</a>
+---
+
+## ⚡ Tech Stack
+
+\<div align="center">
+
+### Languages
+
+\<img src="[https://skillicons.dev/icons?i=cs,py,js,html,css](https://skillicons.dev/icons?i=cs,py,js,html,css)" />
+
+### Frameworks & Databases
+
+\<img src="[https://skillicons.dev/icons?i=dotnet,bootstrap,mysql,mongodb](https://skillicons.dev/icons?i=dotnet,bootstrap,mysql,mongodb)" />
+
+### Tools
+
+\<img src="[https://skillicons.dev/icons?i=git,github,visualstudio,vscode](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)" />
+
+\</div>
+
+---
+
+## 🚀 Featured Projects
+
+\<table> \<tr> \<td width="50%">
+
+### 🏥 Hospital Nurse Rostering
+
+An optimization project focused on generating efficient nurse schedules using different algorithms.
+
+**Tech:** Python, Genetic Algorithm, Backtracking, Local Search.
+
+[🔗 Explore Project](https://github.com/DoniaEid/Hospital-Nurse-Rostering-Optimization)
+
+\</td>
+\<td width="50%">
+
+### 🎓 EduHub
+
+A full-stack educational platform that connects students and instructors through online learning.
+
+**Tech:** C#, ASP.NET Core MVC, Entity Framework Core, SQL Server.
+
+[🔗 Explore Project](https://github.com/DoniaEid/EduHub-)
+
+\</td> \</tr> \<tr> \<td colspan="2">
+
+### 🛡️ Network Intrusion Detection
+
+A machine learning project for detecting and classifying network attacks using supervised learning models.
+
+**Tech:** Python, Scikit-learn, Decision Tree, Random Forest.
+
+\</td> \</tr> \</table>
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=DoniaEid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=DoniaEid\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DoniaEid&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DoniaEid\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=DoniaEid&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DoniaEid\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced ASP.NET Core Development
+- Software Design & Architecture
+- Data Structures & Algorithms
+- Machine Learning
+- Optimization Algorithms
+
+---
+
+\<div align="center">
+
+### 💙 Let's Connect & Create Something Amazing!
+
+**Thanks for visiting my profile!**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:164E63,100:0F172A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:164E63,100:0F172A\&height=110\&section=footer)" width="100%" />
+
+\</div>
